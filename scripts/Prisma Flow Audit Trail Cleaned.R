@@ -83,11 +83,11 @@ screened$title_clean2    <- clean_title(screened$Title)
 
 candidates <- dplyr::anti_join(ident_dedup, screened, by = "title_clean2")
 
-# write.csv(
-#   candidates[, c("source", "title", "doi")],
-#   "prescreening_removals_reviewed_candidates.csv",
-#   row.names = FALSE
-# )
+write.csv(
+  candidates[, c("source", "title", "doi")],
+  "prescreening_removals_reviewed_candidates.csv",
+  row.names = FALSE
+)
 
 cat("Reviewed candidate set exported:", nrow(candidates), "records\n")
 cat("(Over-includes duplicates EndNote caught; count is fixed at 56.)\n")
@@ -320,5 +320,5 @@ print(corpus_characterization)
 # 9. EXPORT
 # ----------------------------------------------------------
 
-# write.csv(audit_summary,          "prisma_audit_summary.csv",          row.names = FALSE)
-# write.csv(reconciliation_summary, "prisma_reconciliation_summary.csv", row.names = FALSE)
+write.csv(audit_summary,          "prisma_audit_summary.csv",          row.names = FALSE)
+write.csv(reconciliation_summary, "prisma_reconciliation_summary.csv", row.names = FALSE)
