@@ -98,7 +98,7 @@ Variables and citations for the heatmaps broken out by theoretical tradition.
 
 ## Supplementary Materials
 
-Full supplementary materials, including detailed tables, figures & heatmaps, and methodological documentation, are provided in the `docs/` directory.
+This files includes full supplementary materials, including detailed tables, figures & heatmaps, and methodological documentation.
 
 ---
 
