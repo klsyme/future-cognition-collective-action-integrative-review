@@ -98,7 +98,7 @@ Variables and citations for the heatmaps broken out by theoretical tradition. CL
 
 ## Supplementary Materials
 
-This files includes full supplementary materials, including detailed tables, figures & heatmaps, and methodological documentation.
+This file includes full supplementary materials, including detailed tables, figures & heatmaps, and methodological documentation.
 
 ---
 
