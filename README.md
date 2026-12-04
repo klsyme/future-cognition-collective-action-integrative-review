@@ -90,6 +90,12 @@ Tables in the manuscript are generated from the processed datasets in `data/`. A
 
 ---
 
+## Citations & Variables for Heatmaps
+
+Variables and citations for the heatmaps broken out by theoretical tradition.
+
+---
+
 ## Supplementary Materials
 
 Full supplementary materials, including detailed tables, figures & heatmaps, and methodological documentation, are provided in the `docs/` directory.
