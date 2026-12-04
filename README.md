@@ -76,7 +76,7 @@ Large language models were used to support:
 - extraction of statistical relationships (predictors, mediators, moderators, and outcomes)
 - writing/editing the manuscript 
 
-All prompts used in these processes are provided in the `materials/` directory for transparency and reproducibility.
+All prompts used in these processes are provided in the `materials/` directory for transparency and reproducibility. 
 
 ---
 
@@ -92,7 +92,7 @@ Tables in the manuscript are generated from the processed datasets in `data/`. A
 
 ## Citations & Variables for Heatmaps
 
-Variables and citations for the heatmaps broken out by theoretical tradition.
+Variables and citations for the heatmaps broken out by theoretical tradition. CLT is further broken down by climate change surveys vs. experiments and infectious disease studies.
 
 ---
 
