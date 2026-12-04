@@ -90,13 +90,13 @@ Tables in the manuscript are generated from the processed datasets in `data/`. A
 
 ---
 
-## Citations & Variables for Heatmaps
+## Citations & Variables for Heatmaps Revised
 
 Variables and citations for the heatmaps broken out by theoretical tradition. CLT is further broken down by climate change surveys vs. experiments and infectious disease studies.
 
 ---
 
-## Supplementary Materials
+## Supplementary Materials 25 Nov
 
 This file includes full supplementary materials, including detailed tables, figures & heatmaps, and methodological documentation.
 
