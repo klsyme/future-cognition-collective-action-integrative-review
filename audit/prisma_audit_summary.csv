@@ -1,0 +1,13 @@
+Stage	Count
+Records identified	1814
+Duplicates removed	519
+Records after deduplication	1295
+Records removed before screening	56
+Records screened	1239
+Records excluded during screening	1102
+Records retained after screening	137
+Unique screened titles	136
+Unique screened DOIs	135
+Database-derived articles	111
+Pre-search articles	22
+Final included articles	133
