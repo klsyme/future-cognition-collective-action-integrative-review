@@ -107,7 +107,7 @@ This files includes full supplementary materials, including detailed tables, fig
 If you use this repository, please cite:
 
 Syme, K. L. (2026).  
-*The Psychology of Cooperation across Time: Future-Oriented Cognition, Appraisals, and Leverage for Long-Term Collective Action.*
+*The Psychology of Cooperation Across Time: Future-Oriented Cognition, Appraisals, and Leverage for Long-Term Collective Action.*
 
 ---
 
