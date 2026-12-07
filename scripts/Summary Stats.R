@@ -526,33 +526,6 @@ summary_table <- d2 %>%
 print(summary_table)
 
 # ============================================================
-# COUNTRY SUMMARYS
-# ============================================================
-
-summary_by_country <- d %>%
-  filter(!is.na(Country2)) %>%
-  group_by(Country2) %>%
-  summarize(
-    N = sum(!is.na(Sample2)),
-    Mean = mean(Sample2, na.rm = TRUE),
-    Median = median(Sample2, na.rm = TRUE),
-    Min = min(Sample2, na.rm = TRUE),
-    Max = max(Sample2, na.rm = TRUE),
-    .groups = "drop"
-  ) %>%
-  mutate(
-    Range = Max - Min,
-    Range_str = paste0(Min, "–", Max)
-  ) %>%
-  arrange(desc(N))
-
-summary_by_country |>
-  mutate(across(
-    c(Mean, Median, Min, Max, Range),
-    ~ round(.x, 1)
-  ))
-
-# ============================================================
 # CONVENIENCE SAMPLING %
 # ============================================================
 
