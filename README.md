@@ -32,7 +32,7 @@ The repository is organised as follows:
   - All processed data used in scripts in alphabetical order
 
 - **`materials/`**
-  - Codebook (variable definitions and coding scheme)  
+  - Codebook extraction form (variable definitions and coding scheme)  
   - LLM prompts used for screening, summarisation, and data extraction  
 
 - **`scripts/`**
@@ -79,7 +79,7 @@ Large language models were used to support:
 - extraction of statistical relationships (predictors, mediators, moderators, and outcomes)
 - writing/editing the manuscript 
 
-All prompts used in these processes are provided in the `materials/` directory for transparency and reproducibility. 
+All prompts used in these processes are provided in the `materials/` directory for transparency and reproducibility. You will need to use your personal API key to run. 
 
 ---
 
