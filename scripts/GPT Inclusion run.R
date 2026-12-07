@@ -46,5 +46,5 @@ print(ac1_result)
 # Get rows where ks_incl and t_incl.gpt disagree
 disagree_d <- d[d$ks_incl != d$t_incl.gpt, ]
 
-# write_xlsx(disagree_d, "C:/Users/kls52/OneDrive - University of Leicester/Existential Threats Syme-Krockow/Integrative Review R Project/round 1 disagreements.xlsx")
-
+# Optional export:
+# write_xlsx(disagree_d, "round_1_disagreements.xlsx")
