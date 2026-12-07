@@ -79,7 +79,7 @@ Large language models were used to support:
 - extraction of statistical relationships (predictors, mediators, moderators, and outcomes)
 - writing/editing the manuscript 
 
-All prompts used in these processes are provided in the `materials/` directory for transparency and reproducibility. You will need to use your personal API key to run. 
+All prompts used in these processes are provided in the `materials/` directory for transparency and reproducibility. You will need to use your personal API key to run the scripts. 
 
 ---
 
