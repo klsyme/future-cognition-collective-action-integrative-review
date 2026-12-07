@@ -88,5 +88,4 @@ onehot_all <- onehot_all %>%
   ) %>%
   relocate(Citation, `Data Collection Methods`, .after = AEid)
 
-#write_xlsx(onehot_all, "C:/Users/kls52/OneDrive - University of Leicester/Existential Threats Syme-Krockow/Integrative Review R Project/AE heatmaps/ae onehot_all_final.xlsx")
-
+# write_xlsx(onehot_all, "ae onehot_all_final.xlsx")
