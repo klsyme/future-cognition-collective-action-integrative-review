@@ -22,11 +22,14 @@ The repository is organised as follows:
   - `prisma_audit_summary.csv` – full flow counts from identification through final inclusion (1814 → 1295 → 1239 → 137 → 133)
   - `prisma_reconciliation_summary.csv` – cross-check of screening vs. final corpus (136 titles; 111 database-derived + 22 pre-search = 133 articles) with the extraction-exclusion breakdown (36 rows = 35 database + 1 pre-search), explaining the 137 → 133 gap
   - `prescreening_removals_reviewed_candidates.csv` – reviewed candidate set for the 56 pre-screening removals; over-includes duplicates EndNote caught (diagnostic; the count is fixed by arithmetic: 1295 − 1239 = 56)
+  - R script for audit is under Scripts
     
 - **`data/`**
-  - `raw/` – original datasets and search outputs  
-  - `processed/` – cleaned datasets used in analysis  
-  - `screening/` – inclusion/exclusion decisions and disagreement resolution  
+  - `2nd coders/` - extracted data of 2nd coders including disagreement resolution
+  - `database results/` – original database results from WOS, PUBMED, SCOPUS
+  - `gpt screening/` – inclusion/exclusion decisions and disagreement resolution
+  - `robust check new search/` – summaries of recent studes
+  - All processed data used in scripts in alphabetical order
 
 - **`materials/`**
   - Codebook (variable definitions and coding scheme)  
