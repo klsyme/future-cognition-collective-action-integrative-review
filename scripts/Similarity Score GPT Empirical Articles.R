@@ -38,8 +38,7 @@ d$similarity_score2.gpt <- pmap_chr(
   }
 )
 
-# write_xlsx(d, "C:/Users/kls52/OneDrive - University of Leicester/Existential Threats Syme-Krockow/Integrative Review R Project/Analyses Data/Round 1 & 2 similarity score.xlsx")
-
+# write_xlsx(d, "Round 1 & 2 similarity score.xlsx")
 
 d <- Round_1_2_similarity_score
 
