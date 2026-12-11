@@ -18,25 +18,40 @@ https://doi.org/10.17605/OSF.IO/CMWTE
 
 The repository is organised as follows:
 
+- **`Supplementary Materials/`**
+  - `Supplementary Materials 25 Nov.pdf` – full supplementary materials, including detailed tables, figures, heatmaps, and methodological documentation
+  - `Citations & Variables for Heatmaps REVISED.pdf` – variables and citations used in heatmap construction, organised by theoretical tradition
+
 - **`audit/`**
-  - `prisma_audit_summary.csv` – full flow counts from identification through final inclusion (1814 → 1295 → 1239 → 137 → 133)
-  - `prisma_reconciliation_summary.csv` – cross-check of screening vs. final corpus (136 titles; 111 database-derived + 22 pre-search = 133 articles) with the extraction-exclusion breakdown (36 rows = 35 database + 1 pre-search), explaining the 137 → 133 gap
-  - `prescreening_removals_reviewed_candidates.csv` – reviewed candidate set for the 56 pre-screening removals; over-includes duplicates EndNote caught (diagnostic; the count is fixed by arithmetic: 1295 − 1239 = 56)
-  - R script for audit is under Scripts
-    
+  - `prisma_audit_summary.csv` – full flow counts from identification through final inclusion
+  - `prisma_reconciliation_summary.csv` – reconciliation between screening decisions and the final corpus
+  - `prescreening_removals_reviewed_candidates.csv` – reviewed candidate set for pre-screening removals
+
 - **`data/`**
-  - `2nd coders/` - extracted data of 2nd coders including disagreement resolution
-  - `database results/` – original database results from WOS, PUBMED, SCOPUS
-  - `gpt screening/` – inclusion/exclusion decisions and disagreement resolution
-  - `robust check new search/` – summaries of recent studes
-  - All processed data used in scripts in alphabetical order
+  - `2nd coders/` – second-coder extractions and disagreement resolution
+  - `database results/` – original search results from Web of Science, PubMed, and Scopus
+  - `gpt screening/` – inclusion/exclusion decisions and adjudication records
+  - `robustness check new search/` – robustness checks based on updated searches
+  - Processed datasets used in analyses, heatmaps, network visualisations, and descriptive statistics
 
 - **`materials/`**
-  - Codebook extraction form (variable definitions and coding scheme)  
-  - LLM prompts used for screening, summarisation, and data extraction  
+  - `Codebook Extraction Form Integrative Review.xlsx` – extraction form and coding scheme
+  - `Inclusion Prompt.docx` – prompt used for article screening
+  - `Prompt Similarity Score.docx` – prompt used for similarity scoring
+  - `Prompt for results summaries.docx` – prompt used for study summarisation
 
 - **`scripts/`**
-  - R scripts for data processing, analysis, and visualisation  
+  - `Audit/` – PRISMA accounting, reconciliation, and audit-trail 
+  - `Descriptive/` – study characteristics, summary statistics, outcome analyses, and temporal trends
+  - `GPT/` – LLM-assisted screening, extraction, validation, and adjudication workflows
+  - `Heatmap/` – theory-specific clustering analyses and heatmap visualisations
+  - `Network/` – network analyses and visualisations
+
+- **`LICENSE`**
+  - Repository license information
+
+- **`README.md`**
+  - Repository documentation and reproducibility guidance
 
 ---
 
