@@ -131,7 +131,12 @@ Syme, K. L. (2026).
 
 ## License
 
-This repository is licensed under the MIT License.  
+Code in this repository is licensed under the MIT License.
+
+Datasets, codebooks, prompts, supplementary materials, and other research materials are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), unless otherwise noted. See `DATA_LICENSE.md` for details.
+
+Original database exports from Web of Science, Scopus, and PubMed remain subject to the terms and conditions of their respective providers.
+
 If you use the data or materials, please cite the associated publication.
 
 ---
